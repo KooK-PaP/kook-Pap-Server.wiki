@@ -1,4 +1,4 @@
-## 🏠 [Home](https://github.com/KooK-PaP/kook-Pap-Server/wiki)
+## 🏠 [KooK-PaP](https://github.com/KooK-PaP/kook-Pap-Server/wiki)
 
 ## 📝 Projects
 * [ERD](https://github.com/KooK-PaP/kook-Pap-Server/wiki/ERD)
