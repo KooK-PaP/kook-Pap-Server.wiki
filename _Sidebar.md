@@ -1,4 +1,4 @@
-## 🏠 [Home](https://github.com/KUSITMS-4GATE/Groad-Server/wiki)
+## 🏠 [Home](https://github.com/KooK-PaP/kook-Pap-Server/wiki)
 
 ## 📝 Projects
 * [ERD](https://github.com/KooK-PaP/kook-Pap-Server/wiki/ERD)
