@@ -5,4 +5,4 @@ ERD 설계 툴 : ERDCloud
 
 
 ## Second ver. (2023. 09 ~ )
-![only kookpap (1)](https://github.com/KooK-PaP/kook-Pap-Server/assets/138233569/2bb9db70-c052-44f1-9329-b42f919968e8)
+![only kookpap (2)](https://github.com/KooK-PaP/kook-Pap-Server/assets/138233569/4f1c003f-ed5b-465b-98bc-bcd1fef7fa25)
